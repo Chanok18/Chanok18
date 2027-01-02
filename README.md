@@ -5,7 +5,7 @@ Hey there, I'm Kevin Quispe 👋
 Connect with me:
 [LinkedIn](https://www.linkedin.com/in/kevin-quispe-0131b1354)
 [Portfolio](https://tofolio-kev.vercel.app/)
-[Email](mailto:kevquispecc@gmail.com)
+kevquispecc@gmail.com
 
 What I build
 Ivera - Sistema en la nube para Ferretería Romel. Centraliza inventario, stock y ventas de 2 tiendas con RUC propio. React Native + Node.js + PostgreSQL.
